@@ -2,6 +2,8 @@
 
 A high-craft, responsive agency landing page for **AgenAI** built with Next.js 15 (App Router), React 19, Tailwind CSS v4, Motion, and Lenis smooth scrolling.
 
+<img width="2608" height="1496" alt="Macbook-Air-localhost (8)" src="https://github.com/user-attachments/assets/16afe03e-86a0-4a7e-b017-9159c8b0db16" />
+
 ## Features
 
 - **Hero & Navigation**: Floating three-zone pill navbar with active section highlighting, mobile drawer, fluid abstract backdrop, tactile dual CTAs, and bottom scroll notch.
