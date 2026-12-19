@@ -1,0 +1,6 @@
+{
+  "name": "AgenAI",
+  "description": "Your AI Sprint Team on Demand. From discovery to deployment, we design, engineer, and evaluate production AI experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
